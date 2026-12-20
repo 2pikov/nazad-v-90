@@ -48,28 +48,28 @@ const BOARD = [
     id: "ads-100", cat: "ads", value: 100, seconds: 20,
     q: "Как назывался популярный порошковый напиток, который продавался в ярких пакетиках?",
     a: "Yupi (Юпи)",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "ads-200", cat: "ads", value: 200, seconds: 20,
     q: "В рекламе какого стирального порошка звучала фраза «Тётя Ася приехала!»?",
     a: "Ariel",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "ads-300", cat: "ads", value: 300, seconds: 25,
     q: "Продолжите рекламный слоган: «Не тормози — ...»",
     a: "Сникерсни!",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "ads-400", cat: "ads", value: 400, seconds: 25,
     q: "Как называлась жевательная резинка с вкладышами-комиксами о любви?",
     a: "Love is...",
-    any: true,
+    any: false,
     note: ""
   },
   {
