@@ -76,7 +76,7 @@ const BOARD = [
     id: "ads-500", cat: "ads", value: 500, seconds: 30,
     q: "Какой напиток рекламировали под слоганом «Не дай себе засохнуть!»?",
     a: "Sprite",
-    any: true,
+    any: false,
     note: ""
   },
 
@@ -122,35 +122,35 @@ const BOARD = [
     id: "tech-100", cat: "tech", value: 100, seconds: 20,
     q: "Как называлась популярная игровая приставка, на которой играли в «Танчики» и «Марио»?",
     a: "Dendy",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "tech-200", cat: "tech", value: 200, seconds: 20,
     q: "Как назывался популярный интернет-мессенджер 90-х с цветком на логотипе?",
     a: "ICQ (Аська)",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "tech-300", cat: "tech", value: 300, seconds: 25,
     q: "Как называлась электронная игрушка в форме яйца, за которой нужно было ухаживать и которую нужно было кормить?",
     a: "Тамагочи",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "tech-400", cat: "tech", value: 400, seconds: 25,
     q: "Какая операционная система Microsoft вышла в 1995 году с кнопкой «Пуск»?",
     a: "Windows 95",
-    any: true,
+    any: false,
     note: ""
   },
   {
     id: "tech-500", cat: "tech", value: 500, seconds: 30,
     q: "Как называлась игровая приставка Sony, ставшая популярной во второй половине 90-х?",
     a: "PlayStation",
-    any: true,
+    any: false,
     note: ""
   },
 ];
